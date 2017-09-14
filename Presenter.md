@@ -17,6 +17,7 @@ module ShoppingCart::ItemsList:Item
     end
   end
 end
+```
 
 ## Let
 
