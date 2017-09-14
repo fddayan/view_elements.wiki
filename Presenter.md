@@ -22,6 +22,8 @@ end
 ## Let
 
 `let` is just sugar syntax for creating lazy methods
+
+```
 module ShoppingCart::ItemsList:Item
   class Presenter < ViewElements::Presenter
     properties :items
@@ -33,3 +35,4 @@ module ShoppingCart::ItemsList:Item
     end
   end
 end
+```
