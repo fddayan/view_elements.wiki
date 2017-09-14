@@ -1,10 +1,12 @@
-A presenter is exposed as local variable in each view. It's not strictly a presenter, whatever that means. 
+A `presenter` is exposed as local variable in the context of each `index.html.erb` for that component. 
+
+It's not strictly a presenter, whatever that means. 
 It can be used as a decorator, as view model, as a helper, or as all of that.
 
 ```ruby
 module ShoppingCart::ItemsList:Item
   class Presenter < ViewElements::Presenter
-    properties :items
+    properties :item
 
     # This method looks like decorator using items
     def name
@@ -23,7 +25,7 @@ end
 
 `let` is just sugar syntax for creating lazy methods
 
-```
+```ruby
 module ShoppingCart::ItemsList:Item
   class Presenter < ViewElements::Presenter
     properties :items
